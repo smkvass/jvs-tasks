@@ -26,6 +26,3 @@ npm run dev
 
 ## Мой промпт
 > Generate completely new React application with AI. Project idea has to be original, fun and as non-basic as possible. The application must be fully functional, interactive, visually appealing, responsive and deployed.
-> Идея: Noir Detective, дело в 5 комнатах. Каждая страница — комната с уликами. Переходы между страницами нужно «заслужить» решением загадок. История зависит от выбора, и убийца каждый раз разный. Страницы: Кабинет → Место преступления → Допрос → Архив → Суд. Геймификация: блокнот улик, таймер, рейтинг детектива, несколько концовок. Вау-эффект: чёрно-белый стиль, «дождь» на CSS, печатающийся текст.
-
-_(Замени этот блок на свой точный промпт, если он отличается.)_
