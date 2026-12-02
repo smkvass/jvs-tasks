@@ -1,0 +1,75 @@
+
+.profile-page h1 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.profile-description {
+  color: #9995ad;
+  margin-bottom: 30px;
+}
+
+.profile-card {
+  max-width: 600px;
+  padding: 30px;
+  background: #211e30;
+  border: 1px solid #39344d;
+  border-radius: 16px;
+}
+
+.profile-large-avatar {
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #3b305e;
+  color: #b8a3ff;
+  margin-bottom: 20px;
+}
+
+.profile-card h2 {
+  color: white;
+  margin-bottom: 5px;
+}
+
+.profile-role {
+  color: #a58aff;
+  margin-bottom: 28px;
+}
+
+.profile-info {
+  display: grid;
+  gap: 18px;
+}
+
+.profile-info div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #a58aff;
+  padding-top: 16px;
+  border-top: 1px solid #39344d;
+}
+
+.profile-info span {
+  color: #9995ad;
+}
+
+.profile-info strong {
+  color: white;
+  margin-left: auto;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 550px) {
+  .profile-info div {
+    flex-wrap: wrap;
+  }
+
+  .profile-info strong {
+    width: 100%;
+    margin-left: 31px;
+  }
+}

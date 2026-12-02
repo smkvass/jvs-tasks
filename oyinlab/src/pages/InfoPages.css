@@ -1,0 +1,90 @@
+.info-page {
+  width: min(100%, 1180px);
+  margin: 0 auto;
+}
+
+.home-hero {
+  position: relative;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: clamp(28px, 5vw, 58px);
+  border: 1px solid #3c3154;
+  border-radius: 22px;
+  background: radial-gradient(ellipse at 80% 50%, #34234f 0%, #211a30 35%, #15141c 78%);
+}
+
+.home-hero-copy { position: relative; z-index: 1; max-width: 620px; }
+.home-hero h1, .info-page-header h1 { max-width: 680px; margin: 10px 0 16px; color: #f6f3fc; font-size: clamp(34px, 5vw, 56px); line-height: 1.08; letter-spacing: -2px; }
+.home-hero h1 span { color: #bd9bff; }
+.home-hero-copy > p:not(.eyebrow), .info-page-header > p:last-child { max-width: 510px; color: #b1adbd; font-size: 15px; line-height: 1.75; }
+.home-actions { display: flex; align-items: center; gap: 22px; margin-top: 28px; }
+.home-actions .create-button, .not-found-page .create-button { display: inline-flex; align-items: center; gap: 9px; }
+.home-secondary-link { color: #d2c3f5; font-size: 13px; }
+.home-secondary-link:hover { color: white; }
+
+.home-orbit { position: relative; flex: 0 0 300px; width: 300px; height: 300px; margin: 0 4% 0 20px; display: grid; place-items: center; }
+.orbit-ring { position: absolute; inset: 10px; border: 1px solid #b89aff35; border-radius: 50%; }
+.orbit-ring-one { animation: orbit-rotate 24s linear infinite; border-top-color: #c2a8ff; }
+.orbit-ring-two { inset: 38px; border-style: dashed; animation: orbit-rotate 36s linear infinite reverse; }
+.orbit-glow { position: absolute; inset: 65px; border-radius: 50%; background: #9b70ff; filter: blur(48px); opacity: .24; animation: orbit-pulse 4s ease-in-out infinite; }
+.orbit-gamepad { position: relative; z-index: 1; color: #d9c9ff; filter: drop-shadow(0 0 22px #a47cff85); animation: gamepad-float 5s ease-in-out infinite; }
+.orbit-spark { position: absolute; color: #d4b9ff; font-size: 26px; animation: orbit-pulse 3s ease-in-out infinite; }
+.orbit-spark-one { top: 38px; right: 44px; }
+.orbit-spark-two { bottom: 46px; left: 34px; animation-delay: 1s; }
+
+.home-pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; margin-top: 18px; }
+.home-pillars article { padding: 22px; border: 1px solid #292633; border-radius: 14px; background: #15141c; }
+.home-pillars article > span, .about-note-icon { display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 14px; border: 1px solid #4a3a66; border-radius: 11px; background: #2a2039; color: #c4b5fd; }
+.home-pillars h2 { margin-bottom: 8px; color: #f1edf8; font-size: 15px; }
+.home-pillars p { color: #9894a4; font-size: 12px; line-height: 1.6; }
+.home-bottom-link { display: flex; align-items: center; gap: 9px; margin-top: 24px; color: #a8a1b7; font-size: 12px; }
+.home-bottom-link > svg { color: #bc9aff; }
+.home-bottom-link a { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; color: #c4b5fd; }
+
+.info-page-header { margin: 12px 0 34px; }
+.info-page-header h1 { font-size: clamp(32px, 4vw, 48px); }
+.about-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.about-step-card { min-height: 220px; padding: 24px; border: 1px solid #302b3e; border-radius: 15px; background: linear-gradient(150deg, #1a1822, #14131a); }
+.about-step-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 34px; color: #c3adf3; }
+.about-step-top span { color: #807590; font-size: 12px; font-weight: 700; letter-spacing: 1px; }
+.about-step-card h2 { margin-bottom: 9px; color: #f2eef9; font-size: 17px; }
+.about-step-card p, .about-note p { color: #a19cad; font-size: 13px; line-height: 1.7; }
+.about-note { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin-top: 18px; padding: 22px; border: 1px solid #3a304d; border-radius: 15px; background: #1b1725; }
+.about-note > div { display: flex; align-items: center; gap: 15px; }
+.about-note-icon { flex: 0 0 44px; margin: 0; width: 44px; height: 44px; }
+.about-note h2 { margin-bottom: 5px; color: #eee9f7; font-size: 15px; }
+.about-note a { display: inline-flex; align-items: center; gap: 7px; flex: 0 0 auto; color: #c5aaff; font-size: 12px; }
+
+.not-found-page { min-height: calc(100vh - 70px); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 30px; text-align: center; }
+.not-found-mark { display: grid; place-items: center; width: 64px; height: 64px; margin-bottom: 25px; border: 1px solid #51406f; border-radius: 18px; color: #c4b5fd; background: #29213e; box-shadow: 0 0 45px #8b5cf633; }
+.not-found-page h1 { margin: 9px 0; color: #f5f1fb; font-size: clamp(30px, 5vw, 44px); }
+.not-found-page > p:not(.eyebrow) { margin-bottom: 22px; color: #a5a0b0; font-size: 14px; }
+
+@keyframes orbit-rotate { to { transform: rotate(360deg); } }
+@keyframes orbit-pulse { 0%, 100% { opacity: .45; transform: scale(.95); } 50% { opacity: .9; transform: scale(1.08); } }
+@keyframes gamepad-float { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-11px) rotate(4deg); } }
+
+@media (max-width: 850px) {
+  .home-orbit { flex-basis: 230px; width: 230px; height: 230px; margin-right: 0; }
+  .about-step-card { padding: 19px; }
+}
+@media (max-width: 650px) {
+  .home-hero { min-height: auto; }
+  .home-orbit { position: absolute; right: -90px; bottom: -110px; opacity: .32; }
+  .home-pillars, .about-steps { grid-template-columns: 1fr; }
+  .home-pillars article { padding: 18px; }
+  .about-step-card { min-height: auto; }
+  .about-step-top { margin-bottom: 20px; }
+  .about-note { align-items: flex-start; flex-direction: column; }
+  .about-note > div { align-items: flex-start; }
+  .home-actions { align-items: flex-start; flex-direction: column; gap: 16px; }
+  .home-bottom-link { align-items: flex-start; flex-wrap: wrap; }
+  .home-bottom-link a { margin-left: 25px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-ring, .orbit-glow, .orbit-gamepad, .orbit-spark { animation: none; }
+}

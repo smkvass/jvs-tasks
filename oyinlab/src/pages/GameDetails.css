@@ -1,0 +1,113 @@
+
+.game-details {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 15px;
+  margin-bottom: 25px;
+  background: #201a2e;
+  border: 1px solid #41315f;
+  border-radius: 8px;
+  color: #c4b5fd;
+  cursor: pointer;
+}
+
+.details-hero {
+  min-height: 330px;
+  display: flex;
+  align-items: flex-end;
+  padding: 35px;
+  border-radius: 15px;
+  background-color: #201a2e;
+  background-position: center;
+  background-size: cover;
+  border: 1px solid #30303c;
+}
+
+.details-content h1 {
+  font-size: 38px;
+  margin: 12px 0 18px;
+}
+
+.details-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  color: #ddd6fe;
+  font-size: 13px;
+}
+
+.details-meta span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.details-section {
+  margin-top: 30px;
+  padding: 25px;
+  background: #15151d;
+  border: 1px solid #272733;
+  border-radius: 12px;
+}
+
+.details-section h2 {
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.details-section p {
+  color: #aaa6b8;
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+.details-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.details-tags span {
+  padding: 8px 12px;
+  background: #29213e;
+  color: #c4b5fd;
+  border-radius: 7px;
+  font-size: 12px;
+}
+
+.details-message {
+  padding: 50px 20px;
+  text-align: center;
+  color: #aaa6b8;
+}
+
+.details-message button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .details-hero {
+    min-height: 260px;
+    padding: 20px;
+  }
+
+  .details-content h1 {
+    font-size: 27px;
+  }
+
+  .details-section {
+    padding: 18px;
+  }
+}
